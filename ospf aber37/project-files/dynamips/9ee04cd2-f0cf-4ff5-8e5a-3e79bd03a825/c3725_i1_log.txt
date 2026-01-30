@@ -1,0 +1,537 @@
+Jan 29 05:57:01.266 VTTY: Console port: waiting connection on tcp port 5000 for protocol IPv6 (FD 10)
+Jan 29 05:57:01.268 VTTY: Console port: waiting connection on tcp port 5000 for protocol IPv4 (FD 11)
+Jan 29 05:57:01.505 slot0: C/H/S settings = 0/4/32
+Jan 29 05:57:01.511 slot1: C/H/S settings = 0/4/32
+Jan 29 05:57:02.504 C3725_BOOT: starting instance (CPU0 PC=0xffffffffbfc00000,idle_pc=0x60c09aa0,JIT on)
+Jan 29 05:57:02.505 CPU0: CPU_STATE: Starting CPU (old state=2)...
+Jan 29 05:57:02.717 ROM: Microcode has started.
+Jan 29 05:57:02.774 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 29 05:57:03.495 CPU0: IO_FPGA: write to unknown addr 0x34, value=0x22, pc=0x60277b10 (size=2)
+Jan 29 05:57:03.497 ROM: unhandled syscall 0x00000047 at pc=0x60c039b4 (a1=0x80007df4,a2=0x6395d4ac,a3=0x0000011c)
+Jan 29 05:57:06.644 ROM: trying to read bootvar 'RANDOM_NUM'
+Jan 29 05:57:06.801 CPU0: PCI: read request for device 'gt96100' at pc=0x6028370c: bus=0,device=0,function=0,reg=0x00
+Jan 29 05:57:06.801 CPU0: PCI: read request for device 'gt96100' at pc=0x60283710: bus=0,device=0,function=0,reg=0x00
+Jan 29 05:57:06.801 CPU0: PCI: read request for device 'gt96100' at pc=0x602834c0: bus=0,device=0,function=0,reg=0x08
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x10
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x10
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x90
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x90
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x14
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x14
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x94
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x94
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x20
+Jan 29 05:57:06.802 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x20
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0xa0
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0xa0
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x04
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x04
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x84
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x84
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x0c
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x0c
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x8c
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x8c
+Jan 29 05:57:06.803 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x10
+Jan 29 05:57:06.804 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x10
+Jan 29 05:57:06.804 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x90
+Jan 29 05:57:06.804 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x90
+Jan 29 05:57:06.804 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x14
+Jan 29 05:57:06.804 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x14
+Jan 29 05:57:06.804 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x94
+Jan 29 05:57:06.805 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x94
+Jan 29 05:57:06.805 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x10).
+Jan 29 05:57:06.805 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x10).
+Jan 29 05:57:06.805 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x90).
+Jan 29 05:57:06.805 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x90).
+Jan 29 05:57:06.805 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x14).
+Jan 29 05:57:06.806 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x14).
+Jan 29 05:57:06.806 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x94).
+Jan 29 05:57:06.806 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x94).
+Jan 29 05:57:06.810 CPU0: IO_FPGA: write to unknown addr 0x32, value=0x40, pc=0x60280a6c (size=2)
+Jan 29 05:57:06.812 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x602992fc (size=2)
+Jan 29 05:57:06.812 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60299328 (size=2)
+Jan 29 05:57:06.812 CPU0: IO_FPGA: write to unknown addr 0x16, value=0x0, pc=0x6029933c (size=2)
+Jan 29 05:57:06.817 CPU0: MTS: read  access to undefined address 0x3c080000 at pc=0x60299370 (size=1)
+Jan 29 05:57:06.842 ROM: unhandled syscall 0x0000003e at pc=0x60c039b4 (a1=0x80007de4,a2=0x6395d488,a3=0x000000f8)
+Jan 29 05:57:06.842 ROM: unhandled syscall 0x00000047 at pc=0x60c039b4 (a1=0x80007dec,a2=0x6395d4ac,a3=0x0000011c)
+Jan 29 05:57:17.872 ROM: trying to read bootvar 'BOOT'
+Jan 29 05:57:17.873 ROM: trying to read bootvar 'CONFIG_FILE'
+Jan 29 05:57:17.873 ROM: trying to read bootvar 'BOOTLDR'
+Jan 29 05:57:17.873 ROM: trying to read bootvar 'RSHELF'
+Jan 29 05:57:17.873 ROM: trying to read bootvar 'DSHELF'
+Jan 29 05:57:17.873 ROM: trying to read bootvar 'DSHELFINFO'
+Jan 29 05:57:17.873 ROM: trying to read bootvar 'RESET_COUNTER'
+Jan 29 05:57:17.874 ROM: trying to read bootvar 'CHRG_LOCRECSN'
+Jan 29 05:57:17.874 ROM: trying to read bootvar 'CHRG_ID'
+Jan 29 05:57:17.874 ROM: trying to read bootvar 'SLOTCACHE'
+Jan 29 05:57:17.874 ROM: trying to read bootvar 'OVERTEMP'
+Jan 29 05:57:17.874 ROM: trying to read bootvar 'DIAG'
+Jan 29 05:57:17.874 ROM: trying to read bootvar 'DIAMETER_ORIGIN_ID'
+Jan 29 05:57:17.874 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 29 05:57:19.903 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60917d68 (size=2)
+Jan 29 05:57:19.903 CPU0: MTS: read  access to undefined address 0x3c080022 at pc=0x60917958 (size=1)
+Jan 29 05:57:19.903 CPU0: MTS: read  access to undefined address 0x3c080023 at pc=0x609179e0 (size=1)
+Jan 29 05:57:19.903 CPU0: MTS: write access to undefined address 0x3c080023 at pc=0x609179ec, value=0x00000000 (size=1)
+Jan 29 05:57:19.903 CPU0: MTS: read  access to undefined address 0x3c080023 at pc=0x609179f8 (size=1)
+Jan 29 05:57:19.903 CPU0: MTS: write access to undefined address 0x3c080023 at pc=0x60917a08, value=0x00000080 (size=1)
+Jan 29 05:57:19.917 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x609197f0 (size=1)
+Jan 29 05:57:19.918 CPU0: MTS: write access to undefined address 0x3c000002 at pc=0x609197fc, value=0x00000080 (size=1)
+Jan 29 05:57:19.918 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x60919800 (size=1)
+Jan 29 05:57:21.012 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 05:57:22.090 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 05:57:23.073 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 05:57:24.113 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 05:57:25.227 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 05:57:26.264 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 05:57:26.264 CPU0: MTS: write access to undefined address 0x3c080007 at pc=0x60917af4, value=0x00000002 (size=1)
+Jan 29 05:57:26.264 CPU0: MTS: write access to undefined address 0x3c080008 at pc=0x60917afc, value=0x00000002 (size=1)
+Jan 29 05:57:26.265 CPU0: MTS: write access to undefined address 0x3c080009 at pc=0x60917b04, value=0x00000002 (size=1)
+Jan 29 05:57:26.265 CPU0: MTS: write access to undefined address 0x3c08000a at pc=0x60917b08, value=0x00000002 (size=1)
+Jan 29 05:57:26.265 CPU0: MTS: write access to undefined address 0x3c08000b at pc=0x60917b0c, value=0x00000002 (size=1)
+Jan 29 05:57:26.265 CPU0: MTS: write access to undefined address 0x3c08000c at pc=0x60917b10, value=0x00000002 (size=1)
+Jan 29 05:57:26.267 CPU0: MTS: read  access to undefined address 0x3c080022 at pc=0x60918a1c (size=1)
+Jan 29 05:57:27.287 CPU0: JIT: partial JIT flush (count=768)
+Jan 29 05:57:35.970 CPU0: IO_FPGA: write to unknown addr 0x34, value=0x33, pc=0x60274ffc (size=2)
+Jan 29 05:57:40.829 CPU0: JIT: flushing data structures (compiled pages=946)
+Jan 29 05:57:55.726 CPU0: JIT: partial JIT flush (count=742)
+Jan 29 05:58:01.377 CPU0: JIT: flushing data structures (compiled pages=975)
+Jan 29 05:58:12.119 CPU0: JIT: partial JIT flush (count=708)
+Jan 29 05:58:21.349 ROM: trying to read bootvar 'PMDEBUG'
+Jan 29 05:58:21.651 ROM: trying to read bootvar 'MONDEBUG'
+Jan 29 05:58:24.511 VTTY: Console port is now connected (accept_fd=10,conn_fd=17)
+Jan 29 05:58:42.930 CPU0: JIT: flushing data structures (compiled pages=1040)
+Jan 29 05:58:46.997 ROM: unhandled syscall 0x0000001a at pc=0x60c039b4 (a1=0x661862bc,a2=0x6395d3f8,a3=0x00000068)
+Jan 29 05:58:46.997 ROM: unhandled syscall 0x00000009 at pc=0x60c039b4 (a1=0x661862bc,a2=0x6395d3b4,a3=0x00000024)
+Jan 29 05:58:50.764 CPU0: JIT: partial JIT flush (count=776)
+Jan 29 05:58:54.542 ROM: trying to read bootvar 'RANDOM_NUM'
+Jan 29 05:58:56.400 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60917d28 (size=2)
+Jan 29 05:58:56.400 CPU0: IO_FPGA: write to unknown addr 0x16, value=0x1, pc=0x60917d30 (size=2)
+Jan 29 05:58:59.894 ROM: trying to read bootvar 'ROM_PERSISTENT_UTC'
+Jan 29 05:59:02.353 CPU0: JIT: flushing data structures (compiled pages=1033)
+Jan 29 05:59:08.074 ROM: trying to set bootvar 'BSI=0'
+Jan 29 05:59:08.097 ROM: trying to read bootvar 'RET_2_RCALTS'
+Jan 29 05:59:08.098 ROM: trying to set bootvar 'RET_2_RCALTS='
+Jan 29 05:59:09.162 CPU0: JIT: partial JIT flush (count=743)
+Jan 29 06:00:58.155 CPU0: JIT: flushing data structures (compiled pages=1044)
+Jan 29 06:00:59.781 CPU0: JIT: partial JIT flush (count=783)
+Jan 29 06:01:02.293 CPU0: JIT: flushing data structures (compiled pages=1016)
+Jan 29 06:01:29.261 CPU0: JIT: partial JIT flush (count=741)
+Jan 29 06:01:36.328 ROM: trying to set bootvar 'RANDOM_NUM=590469063'
+Jan 29 06:03:38.553 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 29 06:03:38.553 ROM: trying to set bootvar 'WARM_REBOOT=FALSE'
+Jan 29 06:03:40.594 CPU0: JIT: flushing data structures (compiled pages=1058)
+Jan 29 06:04:06.286 CPU0: JIT: partial JIT flush (count=753)
+Jan 29 06:04:12.671 CPU0: JIT: flushing data structures (compiled pages=1098)
+Jan 29 06:07:17.441 CPU0: JIT: partial JIT flush (count=639)
+Jan 29 06:09:42.587 CPU0: JIT: flushing data structures (compiled pages=1480)
+Jan 29 06:15:08.551 CPU0: JIT: partial JIT flush (count=571)
+Jan 29 06:15:08.800 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 29 06:15:19.897 CPU0: JIT: flushing data structures (compiled pages=2304)
+Jan 29 06:15:39.054 CPU0: JIT: partial JIT flush (count=749)
+Jan 29 06:15:45.757 CPU0: JIT: flushing data structures (compiled pages=2390)
+Jan 29 06:15:58.757 CPU0: JIT: partial JIT flush (count=738)
+Jan 29 08:09:14.874 VTTY: Console port is now connected (accept_fd=10,conn_fd=17)
+Jan 29 20:55:59.850 VTTY: Console port is now connected (accept_fd=10,conn_fd=17)
+Jan 29 22:06:12.999 CPU0: JIT: flushing data structures (compiled pages=33820)
+Jan 29 22:06:21.752 CPU0: JIT: partial JIT flush (count=782)
+Jan 29 22:06:24.480 CPU0: JIT: flushing data structures (compiled pages=33905)
+Jan 29 22:06:28.755 CPU0: JIT: partial JIT flush (count=753)
+Jan 29 22:06:52.746 CPU0: JIT: flushing data structures (compiled pages=34003)
+Jan 29 22:07:01.570 CPU0: JIT: partial JIT flush (count=769)
+Jan 29 22:07:04.171 CPU0: JIT: flushing data structures (compiled pages=34057)
+Jan 29 22:07:13.054 CPU0: JIT: partial JIT flush (count=750)
+Jan 29 22:07:21.689 CPU0: JIT: flushing data structures (compiled pages=34130)
+Jan 29 22:07:24.558 CPU0: JIT: partial JIT flush (count=727)
+Jan 29 22:07:32.657 CPU0: JIT: flushing data structures (compiled pages=34211)
+Jan 29 22:07:39.117 CPU0: JIT: partial JIT flush (count=776)
+Jan 29 22:07:45.344 CPU0: JIT: flushing data structures (compiled pages=34242)
+Jan 29 22:07:48.317 CPU0: JIT: partial JIT flush (count=744)
+Jan 29 22:08:01.824 CPU0: JIT: flushing data structures (compiled pages=34335)
+Jan 29 22:08:48.007 CPU0: JIT: partial JIT flush (count=700)
+Jan 29 22:09:03.370 CPU0: JIT: flushing data structures (compiled pages=34485)
+Jan 29 22:09:08.202 CPU0: JIT: partial JIT flush (count=744)
+Jan 29 22:09:19.164 CPU0: JIT: flushing data structures (compiled pages=34581)
+Jan 29 22:11:13.976 CPU0: JIT: partial JIT flush (count=606)
+Jan 29 22:11:23.784 CPU0: JIT: flushing data structures (compiled pages=34879)
+Jan 29 22:11:27.024 CPU0: JIT: partial JIT flush (count=735)
+Jan 29 22:11:43.270 CPU0: JIT: flushing data structures (compiled pages=34973)
+Jan 29 22:15:49.570 CPU0: JIT: partial JIT flush (count=607)
+Jan 29 22:15:58.831 CPU0: JIT: flushing data structures (compiled pages=35524)
+Jan 29 22:16:02.145 CPU0: JIT: partial JIT flush (count=743)
+Jan 29 22:16:34.979 CPU0: JIT: flushing data structures (compiled pages=35656)
+Jan 29 22:20:41.532 VTTY: Console port is now connected (accept_fd=10,conn_fd=17)
+Jan 29 22:24:32.650 CPU0: JIT: partial JIT flush (count=564)
+Jan 29 22:24:41.380 CPU0: JIT: flushing data structures (compiled pages=36593)
+Jan 29 22:24:44.502 CPU0: JIT: partial JIT flush (count=744)
+Jan 29 22:25:04.955 CPU0: JIT: flushing data structures (compiled pages=36691)
+Jan 29 22:26:35.426 CPU0: JIT: partial JIT flush (count=640)
+Jan 29 22:26:43.473 CPU0: JIT: flushing data structures (compiled pages=36931)
+Jan 29 22:26:46.412 CPU0: JIT: partial JIT flush (count=744)
+Jan 29 22:26:57.420 CPU0: JIT: flushing data structures (compiled pages=37019)
+Jan 29 22:27:04.680 CPU0: JIT: partial JIT flush (count=776)
+Jan 29 22:27:09.888 CPU0: JIT: flushing data structures (compiled pages=37053)
+Jan 29 22:27:12.814 CPU0: JIT: partial JIT flush (count=748)
+Jan 29 22:27:25.398 CPU0: JIT: flushing data structures (compiled pages=37165)
+Jan 29 22:30:21.956 CPU0: JIT: partial JIT flush (count=616)
+Jan 29 22:30:30.231 CPU0: JIT: flushing data structures (compiled pages=37563)
+Jan 29 22:30:33.169 CPU0: JIT: partial JIT flush (count=743)
+Jan 29 22:31:16.492 CPU0: JIT: flushing data structures (compiled pages=37713)
+Jan 29 22:32:25.164 C3725_STOP: stopping simulation.
+Jan 29 22:32:25.164 CPU0: CPU_STATE: Halting CPU (old state=0)...
+Jan 29 22:32:25.224 VM: shutdown procedure engaged.
+Jan 29 22:32:25.224 VM_OBJECT: Shutdown of object "ns16552"
+Jan 29 22:32:25.225 DEVICE: Removal of device ns16552, fd=-1, host_addr=0x0, flags=0
+Jan 29 22:32:25.225 VM_OBJECT: Shutdown of object "mem_bswap"
+Jan 29 22:32:25.225 DEVICE: Removal of device mem_bswap, fd=-1, host_addr=0x0, flags=0
+Jan 29 22:32:25.225 VM_OBJECT: Shutdown of object "rom"
+Jan 29 22:32:25.225 DEVICE: Removal of device rom, fd=14, host_addr=0xf2690000, flags=1
+Jan 29 22:32:25.225 MMAP: unmapping of device 'rom', fd=14, host_addr=0xf2690000, len=0x200000
+Jan 29 22:32:25.227 VM_OBJECT: Shutdown of object "ram"
+Jan 29 22:32:25.227 DEVICE: Removal of device ram, fd=13, host_addr=0xf2890000, flags=34
+Jan 29 22:32:25.227 MMAP: unmapping of device 'ram', fd=13, host_addr=0xf2890000, len=0x8000000
+Jan 29 22:32:25.551 VM_OBJECT: Shutdown of object "gt96100"
+Jan 29 22:32:25.551 DEVICE: Removal of device gt96100, fd=-1, host_addr=0x0, flags=0
+Jan 29 22:32:25.551 VM_OBJECT: Shutdown of object "io_fpga"
+Jan 29 22:32:25.551 DEVICE: Removal of device io_fpga, fd=-1, host_addr=0x0, flags=0
+Jan 29 22:32:25.551 VM_OBJECT: Shutdown of object "ssa"
+Jan 29 22:32:25.551 DEVICE: Removal of device ssa, fd=12, host_addr=0xfa890000, flags=2
+Jan 29 22:32:25.551 MMAP: unmapping of device 'ssa', fd=12, host_addr=0xfa890000, len=0x7000
+Jan 29 22:32:25.551 VM_OBJECT: Shutdown of object "remote_ctrl"
+Jan 29 22:32:25.551 DEVICE: Removal of device remote_ctrl, fd=-1, host_addr=0x0, flags=0
+Jan 29 22:32:25.551 VM: removing PCI busses.
+Jan 29 22:32:25.551 VM: deleting VTTY.
+Jan 29 22:32:25.552 VTTY: Console port: closing FD 10
+Jan 29 22:32:25.552 VTTY: Console port: closing FD 11
+Jan 29 22:32:25.552 VM: deleting system CPUs.
+Jan 29 22:32:25.552 CPU0: CPU_STATE: Halting CPU (old state=1)...
+Jan 29 22:32:25.823 VM: shutdown procedure completed.
+Jan 29 22:32:32.896 VTTY: Console port: waiting connection on tcp port 5000 for protocol IPv6 (FD 10)
+Jan 29 22:32:32.897 VTTY: Console port: waiting connection on tcp port 5000 for protocol IPv4 (FD 11)
+Jan 29 22:32:33.336 slot0: C/H/S settings = 0/4/32
+Jan 29 22:32:33.427 slot1: C/H/S settings = 0/4/32
+Jan 29 22:32:35.146 C3725_BOOT: starting instance (CPU0 PC=0xffffffffbfc00000,idle_pc=0x60c09aa0,JIT on)
+Jan 29 22:32:35.146 CPU0: CPU_STATE: Starting CPU (old state=2)...
+Jan 29 22:32:35.367 ROM: Microcode has started.
+Jan 29 22:32:35.453 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 29 22:32:37.696 CPU0: IO_FPGA: write to unknown addr 0x34, value=0x22, pc=0x60277b10 (size=2)
+Jan 29 22:32:37.697 ROM: unhandled syscall 0x00000047 at pc=0x60c039b4 (a1=0x80007df4,a2=0x6395d4ac,a3=0x0000011c)
+Jan 29 22:32:44.045 ROM: trying to read bootvar 'RANDOM_NUM'
+Jan 29 22:32:44.298 CPU0: PCI: read request for device 'gt96100' at pc=0x6028370c: bus=0,device=0,function=0,reg=0x00
+Jan 29 22:32:44.298 CPU0: PCI: read request for device 'gt96100' at pc=0x60283710: bus=0,device=0,function=0,reg=0x00
+Jan 29 22:32:44.298 CPU0: PCI: read request for device 'gt96100' at pc=0x602834c0: bus=0,device=0,function=0,reg=0x08
+Jan 29 22:32:44.299 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x10
+Jan 29 22:32:44.299 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x10
+Jan 29 22:32:44.299 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x90
+Jan 29 22:32:44.299 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x90
+Jan 29 22:32:44.300 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x14
+Jan 29 22:32:44.300 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x14
+Jan 29 22:32:44.300 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x94
+Jan 29 22:32:44.300 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x94
+Jan 29 22:32:44.300 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x20
+Jan 29 22:32:44.301 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x20
+Jan 29 22:32:44.301 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0xa0
+Jan 29 22:32:44.301 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0xa0
+Jan 29 22:32:44.301 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x04
+Jan 29 22:32:44.301 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x04
+Jan 29 22:32:44.301 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x84
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x84
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x0c
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x0c
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x8c
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x8c
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x10
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x10
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x90
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x90
+Jan 29 22:32:44.302 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x14
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x14
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x94
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x94
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x10).
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x10).
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x90).
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x90).
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x14).
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x14).
+Jan 29 22:32:44.303 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x94).
+Jan 29 22:32:44.304 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x94).
+Jan 29 22:32:44.307 CPU0: IO_FPGA: write to unknown addr 0x32, value=0x40, pc=0x60280a6c (size=2)
+Jan 29 22:32:44.309 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x602992fc (size=2)
+Jan 29 22:32:44.309 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60299328 (size=2)
+Jan 29 22:32:44.309 CPU0: IO_FPGA: write to unknown addr 0x16, value=0x0, pc=0x6029933c (size=2)
+Jan 29 22:32:44.314 CPU0: MTS: read  access to undefined address 0x3c080000 at pc=0x60299370 (size=1)
+Jan 29 22:32:44.361 ROM: unhandled syscall 0x0000003e at pc=0x60c039b4 (a1=0x80007de4,a2=0x6395d488,a3=0x000000f8)
+Jan 29 22:32:44.361 ROM: unhandled syscall 0x00000047 at pc=0x60c039b4 (a1=0x80007dec,a2=0x6395d4ac,a3=0x0000011c)
+Jan 29 22:32:57.419 ROM: trying to read bootvar 'BOOT'
+Jan 29 22:32:57.419 ROM: trying to read bootvar 'CONFIG_FILE'
+Jan 29 22:32:57.419 ROM: trying to read bootvar 'BOOTLDR'
+Jan 29 22:32:57.419 ROM: trying to read bootvar 'RSHELF'
+Jan 29 22:32:57.419 ROM: trying to read bootvar 'DSHELF'
+Jan 29 22:32:57.420 ROM: trying to read bootvar 'DSHELFINFO'
+Jan 29 22:32:57.420 ROM: trying to read bootvar 'RESET_COUNTER'
+Jan 29 22:32:57.420 ROM: trying to read bootvar 'CHRG_LOCRECSN'
+Jan 29 22:32:57.420 ROM: trying to read bootvar 'CHRG_ID'
+Jan 29 22:32:57.420 ROM: trying to read bootvar 'SLOTCACHE'
+Jan 29 22:32:57.420 ROM: trying to read bootvar 'OVERTEMP'
+Jan 29 22:32:57.420 ROM: trying to read bootvar 'DIAG'
+Jan 29 22:32:57.426 ROM: trying to read bootvar 'DIAMETER_ORIGIN_ID'
+Jan 29 22:32:57.426 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 29 22:32:59.499 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60917d68 (size=2)
+Jan 29 22:32:59.499 CPU0: MTS: read  access to undefined address 0x3c080022 at pc=0x60917958 (size=1)
+Jan 29 22:32:59.499 CPU0: MTS: read  access to undefined address 0x3c080023 at pc=0x609179e0 (size=1)
+Jan 29 22:32:59.499 CPU0: MTS: write access to undefined address 0x3c080023 at pc=0x609179ec, value=0x00000000 (size=1)
+Jan 29 22:32:59.499 CPU0: MTS: read  access to undefined address 0x3c080023 at pc=0x609179f8 (size=1)
+Jan 29 22:32:59.500 CPU0: MTS: write access to undefined address 0x3c080023 at pc=0x60917a08, value=0x00000080 (size=1)
+Jan 29 22:32:59.502 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x609197f0 (size=1)
+Jan 29 22:32:59.502 CPU0: MTS: write access to undefined address 0x3c000002 at pc=0x609197fc, value=0x00000080 (size=1)
+Jan 29 22:32:59.502 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x60919800 (size=1)
+Jan 29 22:33:00.676 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 22:33:02.018 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 22:33:03.095 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 22:33:04.080 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 22:33:04.933 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 22:33:06.014 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 29 22:33:06.015 CPU0: MTS: write access to undefined address 0x3c080007 at pc=0x60917af4, value=0x00000002 (size=1)
+Jan 29 22:33:06.015 CPU0: MTS: write access to undefined address 0x3c080008 at pc=0x60917afc, value=0x00000002 (size=1)
+Jan 29 22:33:06.015 CPU0: MTS: write access to undefined address 0x3c080009 at pc=0x60917b04, value=0x00000002 (size=1)
+Jan 29 22:33:06.015 CPU0: MTS: write access to undefined address 0x3c08000a at pc=0x60917b08, value=0x00000002 (size=1)
+Jan 29 22:33:06.015 CPU0: MTS: write access to undefined address 0x3c08000b at pc=0x60917b0c, value=0x00000002 (size=1)
+Jan 29 22:33:06.015 CPU0: MTS: write access to undefined address 0x3c08000c at pc=0x60917b10, value=0x00000002 (size=1)
+Jan 29 22:33:06.017 CPU0: MTS: read  access to undefined address 0x3c080022 at pc=0x60918a1c (size=1)
+Jan 29 22:33:07.251 CPU0: JIT: partial JIT flush (count=768)
+Jan 29 22:33:15.979 CPU0: IO_FPGA: write to unknown addr 0x34, value=0x33, pc=0x60274ffc (size=2)
+Jan 29 22:33:21.409 CPU0: JIT: flushing data structures (compiled pages=946)
+Jan 29 22:33:31.574 CPU0: JIT: partial JIT flush (count=744)
+Jan 29 22:33:36.588 CPU0: JIT: flushing data structures (compiled pages=976)
+Jan 29 22:33:45.109 CPU0: JIT: partial JIT flush (count=708)
+Jan 29 22:33:51.092 ROM: trying to read bootvar 'PMDEBUG'
+Jan 29 22:33:51.226 ROM: trying to read bootvar 'MONDEBUG'
+Jan 29 22:34:01.750 CPU0: JIT: flushing data structures (compiled pages=1041)
+Jan 29 22:34:05.357 ROM: unhandled syscall 0x0000001a at pc=0x60c039b4 (a1=0x661862bc,a2=0x6395d3f8,a3=0x00000068)
+Jan 29 22:34:05.357 ROM: unhandled syscall 0x00000009 at pc=0x60c039b4 (a1=0x661862bc,a2=0x6395d3b4,a3=0x00000024)
+Jan 29 22:34:08.912 CPU0: JIT: partial JIT flush (count=777)
+Jan 29 22:34:12.592 ROM: trying to read bootvar 'RANDOM_NUM'
+Jan 29 22:34:16.922 CPU0: JIT: flushing data structures (compiled pages=1029)
+Jan 29 22:34:22.167 CPU0: JIT: partial JIT flush (count=748)
+Jan 29 22:34:28.669 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60917d28 (size=2)
+Jan 29 22:34:28.670 CPU0: IO_FPGA: write to unknown addr 0x16, value=0x1, pc=0x60917d30 (size=2)
+Jan 29 22:34:29.613 VTTY: Console port is now connected (accept_fd=10,conn_fd=19)
+Jan 29 22:34:30.000 ROM: trying to read bootvar 'ROM_PERSISTENT_UTC'
+Jan 29 22:34:32.708 CPU0: JIT: flushing data structures (compiled pages=1028)
+Jan 29 22:34:45.285 ROM: trying to set bootvar 'BSI=0'
+Jan 29 22:34:45.290 ROM: trying to read bootvar 'RET_2_RCALTS'
+Jan 29 22:34:45.291 ROM: trying to set bootvar 'RET_2_RCALTS='
+Jan 29 22:34:45.896 CPU0: JIT: partial JIT flush (count=743)
+Jan 29 22:35:19.297 ROM: trying to set bootvar 'RANDOM_NUM=370902264'
+Jan 30 00:23:36.232 VTTY: Console port is now connected (accept_fd=10,conn_fd=19)
+Jan 30 00:23:40.892 CPU0: JIT: flushing data structures (compiled pages=10726)
+Jan 30 00:28:01.808 CPU0: JIT: partial JIT flush (count=574)
+Jan 30 00:28:14.536 CPU0: JIT: flushing data structures (compiled pages=11338)
+Jan 30 00:28:18.851 CPU0: JIT: partial JIT flush (count=749)
+Jan 30 00:29:07.524 CPU0: JIT: flushing data structures (compiled pages=11506)
+Jan 30 00:32:01.319 CPU0: JIT: partial JIT flush (count=604)
+Jan 30 00:32:58.898 CPU0: JIT: flushing data structures (compiled pages=11836)
+Jan 30 00:33:30.060 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 00:33:33.140 CPU0: JIT: partial JIT flush (count=724)
+Jan 30 00:34:06.834 CPU0: JIT: flushing data structures (compiled pages=11972)
+Jan 30 00:34:13.839 CPU0: JIT: partial JIT flush (count=734)
+Jan 30 00:34:21.668 CPU0: JIT: flushing data structures (compiled pages=12062)
+Jan 30 00:34:51.710 CPU0: JIT: partial JIT flush (count=763)
+Jan 30 00:34:57.448 CPU0: JIT: flushing data structures (compiled pages=12138)
+Jan 30 00:35:01.997 CPU0: JIT: partial JIT flush (count=795)
+Jan 30 00:35:55.142 CPU0: JIT: flushing data structures (compiled pages=12279)
+Jan 30 00:39:16.065 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 00:39:17.230 CPU0: JIT: partial JIT flush (count=602)
+Jan 30 00:39:40.029 CPU0: JIT: flushing data structures (compiled pages=12743)
+Jan 30 00:39:49.291 CPU0: JIT: partial JIT flush (count=724)
+Jan 30 00:40:43.478 CPU0: JIT: flushing data structures (compiled pages=12914)
+Jan 30 00:42:47.820 CPU0: JIT: partial JIT flush (count=623)
+Jan 30 00:43:08.181 CPU0: JIT: flushing data structures (compiled pages=13244)
+Jan 30 00:43:16.666 CPU0: JIT: partial JIT flush (count=735)
+Jan 30 00:44:07.521 CPU0: JIT: flushing data structures (compiled pages=13358)
+Jan 30 00:46:24.445 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 00:46:25.407 CPU0: JIT: partial JIT flush (count=598)
+Jan 30 00:46:50.789 CPU0: JIT: flushing data structures (compiled pages=13760)
+Jan 30 00:46:56.354 CPU0: JIT: partial JIT flush (count=721)
+Jan 30 00:47:14.396 CPU0: JIT: flushing data structures (compiled pages=13860)
+Jan 30 00:54:13.961 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 00:54:15.561 CPU0: JIT: partial JIT flush (count=583)
+Jan 30 00:54:39.945 CPU0: JIT: flushing data structures (compiled pages=14765)
+Jan 30 00:54:45.924 CPU0: JIT: partial JIT flush (count=729)
+Jan 30 00:55:00.391 CPU0: JIT: flushing data structures (compiled pages=14861)
+Jan 30 01:04:36.956 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 01:04:37.251 CPU0: JIT: partial JIT flush (count=515)
+Jan 30 01:04:57.236 CPU0: JIT: flushing data structures (compiled pages=16202)
+Jan 30 01:05:03.269 CPU0: JIT: partial JIT flush (count=740)
+Jan 30 01:05:07.497 CPU0: JIT: flushing data structures (compiled pages=16257)
+Jan 30 01:05:30.758 CPU0: JIT: partial JIT flush (count=734)
+Jan 30 01:08:51.770 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 01:08:53.441 CPU0: JIT: flushing data structures (compiled pages=16712)
+Jan 30 01:09:18.333 CPU0: JIT: partial JIT flush (count=760)
+Jan 30 01:09:24.515 CPU0: JIT: flushing data structures (compiled pages=16805)
+Jan 30 01:09:40.444 CPU0: JIT: partial JIT flush (count=733)
+Jan 30 05:18:27.569 VTTY: Console port is now connected (accept_fd=10,conn_fd=19)
+Jan 30 05:21:10.826 CPU0: JIT: flushing data structures (compiled pages=26409)
+Jan 30 05:21:18.975 CPU0: JIT: partial JIT flush (count=774)
+Jan 30 05:21:30.290 CPU0: JIT: flushing data structures (compiled pages=26455)
+Jan 30 05:21:34.525 CPU0: JIT: partial JIT flush (count=741)
+Jan 30 05:21:51.407 CPU0: JIT: flushing data structures (compiled pages=26577)
+Jan 30 05:29:23.492 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 05:29:23.798 CPU0: JIT: partial JIT flush (count=560)
+Jan 30 05:29:49.690 CPU0: JIT: flushing data structures (compiled pages=27773)
+Jan 30 05:29:55.936 CPU0: JIT: partial JIT flush (count=734)
+Jan 30 05:30:00.032 CPU0: JIT: flushing data structures (compiled pages=27830)
+Jan 30 05:30:28.582 CPU0: JIT: partial JIT flush (count=712)
+Jan 30 05:31:22.980 C3725_STOP: stopping simulation.
+Jan 30 05:31:22.980 CPU0: CPU_STATE: Halting CPU (old state=0)...
+Jan 30 05:31:23.035 VM: shutdown procedure engaged.
+Jan 30 05:31:23.035 VM_OBJECT: Shutdown of object "slot1"
+Jan 30 05:31:23.035 DEVICE: Removal of device slot1, fd=-1, host_addr=0x0, flags=2
+Jan 30 05:31:23.036 VM_OBJECT: Shutdown of object "slot0"
+Jan 30 05:31:23.036 DEVICE: Removal of device slot0, fd=-1, host_addr=0x0, flags=2
+Jan 30 05:31:23.036 VM_OBJECT: Shutdown of object "ns16552"
+Jan 30 05:31:23.036 DEVICE: Removal of device ns16552, fd=-1, host_addr=0x0, flags=0
+Jan 30 05:31:23.036 VM_OBJECT: Shutdown of object "mem_bswap"
+Jan 30 05:31:23.036 DEVICE: Removal of device mem_bswap, fd=-1, host_addr=0x0, flags=0
+Jan 30 05:31:23.036 VM_OBJECT: Shutdown of object "rom"
+Jan 30 05:31:23.036 DEVICE: Removal of device rom, fd=14, host_addr=0xf2730000, flags=1
+Jan 30 05:31:23.037 MMAP: unmapping of device 'rom', fd=14, host_addr=0xf2730000, len=0x200000
+Jan 30 05:31:23.038 VM_OBJECT: Shutdown of object "ram"
+Jan 30 05:31:23.039 DEVICE: Removal of device ram, fd=13, host_addr=0xf2930000, flags=34
+Jan 30 05:31:23.039 MMAP: unmapping of device 'ram', fd=13, host_addr=0xf2930000, len=0x8000000
+Jan 30 05:31:23.365 VM_OBJECT: Shutdown of object "gt96100"
+Jan 30 05:31:23.365 DEVICE: Removal of device gt96100, fd=-1, host_addr=0x0, flags=0
+Jan 30 05:31:23.365 VM_OBJECT: Shutdown of object "io_fpga"
+Jan 30 05:31:23.365 DEVICE: Removal of device io_fpga, fd=-1, host_addr=0x0, flags=0
+Jan 30 05:31:23.365 VM_OBJECT: Shutdown of object "ssa"
+Jan 30 05:31:23.366 DEVICE: Removal of device ssa, fd=12, host_addr=0xfa930000, flags=2
+Jan 30 05:31:23.366 MMAP: unmapping of device 'ssa', fd=12, host_addr=0xfa930000, len=0x7000
+Jan 30 05:31:23.366 VM_OBJECT: Shutdown of object "remote_ctrl"
+Jan 30 05:31:23.366 DEVICE: Removal of device remote_ctrl, fd=-1, host_addr=0x0, flags=0
+Jan 30 05:31:23.366 VM: removing PCI busses.
+Jan 30 05:31:23.366 VM: deleting VTTY.
+Jan 30 05:31:23.367 VTTY: Console port: closing FD 10
+Jan 30 05:31:23.367 VTTY: Console port: closing FD 11
+Jan 30 05:31:23.367 VM: deleting system CPUs.
+Jan 30 05:31:23.367 CPU0: CPU_STATE: Halting CPU (old state=1)...
+Jan 30 05:31:23.584 VM: shutdown procedure completed.
+Jan 30 05:31:30.610 VTTY: Console port: waiting connection on tcp port 5000 for protocol IPv6 (FD 10)
+Jan 30 05:31:30.611 VTTY: Console port: waiting connection on tcp port 5000 for protocol IPv4 (FD 11)
+Jan 30 05:31:30.958 slot0: C/H/S settings = 0/4/32
+Jan 30 05:31:30.964 slot1: C/H/S settings = 0/4/32
+Jan 30 05:31:31.878 C3725_BOOT: starting instance (CPU0 PC=0xffffffffbfc00000,idle_pc=0x60c09aa0,JIT on)
+Jan 30 05:31:31.878 CPU0: CPU_STATE: Starting CPU (old state=2)...
+Jan 30 05:31:32.008 ROM: Microcode has started.
+Jan 30 05:31:32.059 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 05:31:32.819 CPU0: IO_FPGA: write to unknown addr 0x34, value=0x22, pc=0x60277b10 (size=2)
+Jan 30 05:31:32.820 ROM: unhandled syscall 0x00000047 at pc=0x60c039b4 (a1=0x80007df4,a2=0x6395d4ac,a3=0x0000011c)
+Jan 30 05:31:36.058 ROM: trying to read bootvar 'RANDOM_NUM'
+Jan 30 05:31:36.217 CPU0: PCI: read request for device 'gt96100' at pc=0x6028370c: bus=0,device=0,function=0,reg=0x00
+Jan 30 05:31:36.218 CPU0: PCI: read request for device 'gt96100' at pc=0x60283710: bus=0,device=0,function=0,reg=0x00
+Jan 30 05:31:36.218 CPU0: PCI: read request for device 'gt96100' at pc=0x602834c0: bus=0,device=0,function=0,reg=0x08
+Jan 30 05:31:36.218 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x10
+Jan 30 05:31:36.218 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x10
+Jan 30 05:31:36.218 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x90
+Jan 30 05:31:36.218 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x90
+Jan 30 05:31:36.218 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x14
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x14
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x94
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x10000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x94
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x20
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x20
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0xa0
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x14000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0xa0
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x04
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x04
+Jan 30 05:31:36.219 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x84
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000146) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x84
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x0c
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x0c
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x8c
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000007) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x8c
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x10
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x10
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x90
+Jan 30 05:31:36.220 CPU0: PCI: write request (data=0x00000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x90
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x14
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x14
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x60283608: bus=0,device=0,function=0,reg=0x94
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0x20000000) for device 'gt96100' at pc=0x6028360c: bus=0,device=0,function=0,reg=0x94
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x10).
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x10).
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x90).
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0xc0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x90).
+Jan 30 05:31:36.221 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x14).
+Jan 30 05:31:36.222 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x14).
+Jan 30 05:31:36.222 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x60283608 (bus=0,device=0,function=1,reg=0x94).
+Jan 30 05:31:36.222 CPU0: PCI: write request (data=0xe0000000) for unknown device at pc=0x6028360c (bus=0,device=0,function=1,reg=0x94).
+Jan 30 05:31:36.225 CPU0: IO_FPGA: write to unknown addr 0x32, value=0x40, pc=0x60280a6c (size=2)
+Jan 30 05:31:36.227 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x602992fc (size=2)
+Jan 30 05:31:36.227 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60299328 (size=2)
+Jan 30 05:31:36.227 CPU0: IO_FPGA: write to unknown addr 0x16, value=0x0, pc=0x6029933c (size=2)
+Jan 30 05:31:36.232 CPU0: MTS: read  access to undefined address 0x3c080000 at pc=0x60299370 (size=1)
+Jan 30 05:31:36.256 ROM: unhandled syscall 0x0000003e at pc=0x60c039b4 (a1=0x80007de4,a2=0x6395d488,a3=0x000000f8)
+Jan 30 05:31:36.256 ROM: unhandled syscall 0x00000047 at pc=0x60c039b4 (a1=0x80007dec,a2=0x6395d4ac,a3=0x0000011c)
+Jan 30 05:31:46.852 ROM: trying to read bootvar 'BOOT'
+Jan 30 05:31:46.892 ROM: trying to read bootvar 'CONFIG_FILE'
+Jan 30 05:31:46.892 ROM: trying to read bootvar 'BOOTLDR'
+Jan 30 05:31:46.893 ROM: trying to read bootvar 'RSHELF'
+Jan 30 05:31:46.893 ROM: trying to read bootvar 'DSHELF'
+Jan 30 05:31:46.893 ROM: trying to read bootvar 'DSHELFINFO'
+Jan 30 05:31:46.893 ROM: trying to read bootvar 'RESET_COUNTER'
+Jan 30 05:31:46.893 ROM: trying to read bootvar 'CHRG_LOCRECSN'
+Jan 30 05:31:46.893 ROM: trying to read bootvar 'CHRG_ID'
+Jan 30 05:31:46.894 ROM: trying to read bootvar 'SLOTCACHE'
+Jan 30 05:31:46.894 ROM: trying to read bootvar 'OVERTEMP'
+Jan 30 05:31:46.894 ROM: trying to read bootvar 'DIAG'
+Jan 30 05:31:46.894 ROM: trying to read bootvar 'DIAMETER_ORIGIN_ID'
+Jan 30 05:31:46.894 ROM: trying to read bootvar 'WARM_REBOOT'
+Jan 30 05:31:48.869 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60917d68 (size=2)
+Jan 30 05:31:48.870 CPU0: MTS: read  access to undefined address 0x3c080022 at pc=0x60917958 (size=1)
+Jan 30 05:31:48.870 CPU0: MTS: read  access to undefined address 0x3c080023 at pc=0x609179e0 (size=1)
+Jan 30 05:31:48.870 CPU0: MTS: write access to undefined address 0x3c080023 at pc=0x609179ec, value=0x00000000 (size=1)
+Jan 30 05:31:48.870 CPU0: MTS: read  access to undefined address 0x3c080023 at pc=0x609179f8 (size=1)
+Jan 30 05:31:48.870 CPU0: MTS: write access to undefined address 0x3c080023 at pc=0x60917a08, value=0x00000080 (size=1)
+Jan 30 05:31:48.872 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x609197f0 (size=1)
+Jan 30 05:31:48.873 CPU0: MTS: write access to undefined address 0x3c000002 at pc=0x609197fc, value=0x00000080 (size=1)
+Jan 30 05:31:48.873 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x60919800 (size=1)
+Jan 30 05:31:49.906 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 30 05:31:50.998 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 30 05:31:52.233 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 30 05:31:53.436 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 30 05:31:54.406 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 30 05:31:55.738 CPU0: MTS: read  access to undefined address 0x3c000002 at pc=0x6091982c (size=1)
+Jan 30 05:31:55.738 CPU0: MTS: write access to undefined address 0x3c080007 at pc=0x60917af4, value=0x00000002 (size=1)
+Jan 30 05:31:55.738 CPU0: MTS: write access to undefined address 0x3c080008 at pc=0x60917afc, value=0x00000002 (size=1)
+Jan 30 05:31:55.738 CPU0: MTS: write access to undefined address 0x3c080009 at pc=0x60917b04, value=0x00000002 (size=1)
+Jan 30 05:31:55.738 CPU0: MTS: write access to undefined address 0x3c08000a at pc=0x60917b08, value=0x00000002 (size=1)
+Jan 30 05:31:55.738 CPU0: MTS: write access to undefined address 0x3c08000b at pc=0x60917b0c, value=0x00000002 (size=1)
+Jan 30 05:31:55.739 CPU0: MTS: write access to undefined address 0x3c08000c at pc=0x60917b10, value=0x00000002 (size=1)
+Jan 30 05:31:55.742 CPU0: MTS: read  access to undefined address 0x3c080022 at pc=0x60918a1c (size=1)
+Jan 30 05:31:57.120 CPU0: JIT: partial JIT flush (count=768)
+Jan 30 05:32:04.969 CPU0: IO_FPGA: write to unknown addr 0x34, value=0x33, pc=0x60274ffc (size=2)
+Jan 30 05:32:08.529 CPU0: JIT: flushing data structures (compiled pages=946)
+Jan 30 05:32:19.334 CPU0: JIT: partial JIT flush (count=744)
+Jan 30 05:32:25.031 CPU0: JIT: flushing data structures (compiled pages=976)
+Jan 30 05:32:34.343 CPU0: JIT: partial JIT flush (count=708)
+Jan 30 05:32:40.854 ROM: trying to read bootvar 'PMDEBUG'
+Jan 30 05:32:41.005 ROM: trying to read bootvar 'MONDEBUG'
+Jan 30 05:32:53.006 CPU0: JIT: flushing data structures (compiled pages=1041)
+Jan 30 05:32:57.694 ROM: unhandled syscall 0x0000001a at pc=0x60c039b4 (a1=0x661862bc,a2=0x6395d3f8,a3=0x00000068)
+Jan 30 05:32:57.695 ROM: unhandled syscall 0x00000009 at pc=0x60c039b4 (a1=0x661862bc,a2=0x6395d3b4,a3=0x00000024)
+Jan 30 05:33:02.426 CPU0: JIT: partial JIT flush (count=777)
+Jan 30 05:33:07.268 ROM: trying to read bootvar 'RANDOM_NUM'
+Jan 30 05:33:13.927 CPU0: JIT: flushing data structures (compiled pages=1029)
+Jan 30 05:33:20.427 CPU0: JIT: partial JIT flush (count=747)
+Jan 30 05:33:25.399 CPU0: IO_FPGA: read from unknown addr 0x16, pc=0x60917d28 (size=2)
+Jan 30 05:33:25.399 CPU0: IO_FPGA: write to unknown addr 0x16, value=0x1, pc=0x60917d30 (size=2)
+Jan 30 05:33:25.945 ROM: trying to read bootvar 'ROM_PERSISTENT_UTC'
+Jan 30 05:33:27.361 CPU0: JIT: flushing data structures (compiled pages=1027)
+Jan 30 05:33:34.829 ROM: trying to set bootvar 'BSI=0'
+Jan 30 05:33:34.833 ROM: trying to read bootvar 'RET_2_RCALTS'
+Jan 30 05:33:34.834 ROM: trying to set bootvar 'RET_2_RCALTS='
+Jan 30 05:33:35.215 CPU0: JIT: partial JIT flush (count=744)
+Jan 30 05:34:03.914 ROM: trying to set bootvar 'RANDOM_NUM=120183879'
+Jan 30 05:34:22.100 VTTY: Console port is now connected (accept_fd=10,conn_fd=19)
+Jan 30 05:35:40.704 CPU0: JIT: flushing data structures (compiled pages=1361)
